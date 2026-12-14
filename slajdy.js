@@ -26,3 +26,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Adaptuj po cichu', quote: 'Model ma wartość nie wtedy, gdy znasz cztery litery, ale gdy w poniedziałek powiesz jedno zdanie w innej kolejności — i zobaczysz inną reakcję.', n: 'Nie opowiadaj klientowi o DISC. Nazywanie typu na głos brzmi jak diagnoza i psuje rozmowę.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[3].fig = 'img/disc-matrix.svg';
+window.SLIDES.slides[3].cap = 'Dwie osie: aktywność i odbiór środowiska dają cztery strategie.';
+window.SLIDES.slides[5].fig = 'img/disc-intensity.svg';
+window.SLIDES.slides[5].cap = 'To samo zachowanie w trzech natężeniach — i karikatura jako sygnał presji.';
+window.SLIDES.slides[14].fig = 'img/disc-adapt.svg';
+window.SLIDES.slides[14].cap = 'Jedna oferta, cztery języki. Zmienia się kolejność i tempo, nie treść.';
