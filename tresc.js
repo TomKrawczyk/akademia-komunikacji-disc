@@ -101,17 +101,17 @@ window.ACADEMY = {
             ] },
             { t: 'h', v: 'Pięć zasad rozmowy z D' },
             { t: 'ol', v: [
-              '<b>Wynik w pierwszym zdaniu.</b> Nie „chciałbym opowiedzieć o naszej firmie”, a „możemy obniżyć koszt energii o około 40 tysięcy rocznie, w 6 tygodni od podpisu”.',
+              '<b>Wynik w pierwszym zdaniu.</b> Nie „chciałbym opowiedzieć o naszej firmie”, a „możemy skrócić czas obsługi zamówienia o połowę, we wdrożeniu gotowym w 6 tygodni od podpisu”.',
               '<b>Maksymalnie trzy opcje.</b> Dziesięć wariantów to dla D dziesięć powodów, żeby odłożyć decyzję.',
-              '<b>Mów efektem, nie procesem.</b> Nie „przeprowadzimy audyt, potem projekt, potem zgłoszenie”, a „od podpisu do produkcji 8 tygodni, formalności po naszej stronie”.',
+              '<b>Mów efektem, nie procesem.</b> Nie „przeprowadzimy audyt, potem projekt, potem zgłoszenie”, a „od podpisu do uruchomienia 8 tygodni, formalności po naszej stronie”.',
               '<b>Daj wybór, nie instrukcję.</b> „Wariant A czy B?” działa lepiej niż „proponuję A”.',
               '<b>Nie broń się, gdy testuje.</b> D sprawdza cię naciskiem. Spokojna, konkretna odpowiedź buduje zaufanie szybciej niż uprzejmość.'
             ] },
             { t: 'scene', title: 'Scenka: D testuje handlowca', lines: [
               { who: 'Klient D', cls: 'k', text: 'Ile to kosztuje? Tylko bez prezentacji.' },
-              { who: 'Handlowiec', cls: 'c', text: 'Dla 20 kWp z magazynem 10 kWh: 68 tysięcy netto, 8% VAT, zwrot około 5 lat przy waszym zużyciu. Montaż w 6 tygodni. Chce pan wariant z magazynem czy bez?' },
+              { who: 'Handlowiec', cls: 'c', text: 'Wdrożenie na 40 stanowisk: 68 tysięcy netto, abonament 2 tysiące miesięcznie, zwrot około 5 lat przy waszej skali. Start w 6 tygodni. Chce pan wariant podstawowy czy zintegrowany z waszym systemem finansowym?' },
               { who: 'Klient D', cls: 'k', text: 'A dlaczego tak drogo? Konkurent dał 61.' },
-              { who: 'Handlowiec', cls: 'c', text: 'Bo u nich nie ma monitoringu i serwisu w 48 godzinach. Jeśli cena jest jedynym kryterium, jestem droższy o 7 tysięcy. Jeśli liczy się czas przestoju — jestem tańszy.' }
+              { who: 'Handlowiec', cls: 'c', text: 'Bo u nich nie ma opieki powdrożeniowej i reakcji w 48 godzinach. Jeśli cena jest jedynym kryterium, jestem droższy o 7 tysięcy. Jeśli liczy się czas przestoju — jestem tańszy.' }
             ], note: 'D nie chce być lubiany. Chce wiedzieć, czy jesteś konkretny i czy umiesz się postawić.' },
             { t: 'warn', v: '<b>D nie znaczy agresywny.</b> Wiele osób D jest rzeczowych i spokojnych, tylko bardzo szybkich. Nie myl tempa z wrogością — i nie przepraszaj za zajmowanie czasu, bo to dla D sygnał słabości.' }
           ],
@@ -129,7 +129,7 @@ window.ACADEMY = {
         },
         {
           n: '04',
-          title: 'I — Wpływowy: ludzie, energia, historia',
+          title: 'I — Wpływowy: ludzie, emocje, historia',
           lede: 'Klient, który kupuje relację i poczucie wyjątkowości. Największe ryzyko: entuzjazm, który nigdy nie staje się decyzją.',
           blocks: [
             { t: 'p', v: 'I jest nastawiony na ludzi i uznanie. Mówi obrazowo, opowiada, wciąga innych. Decyzję podejmuje pod wpływem emocji i otoczenia: kto jeszcze to ma, kto polecił, jak będzie się czuł po zakupie. Najczęściej to handlowiec, marketing, manager sprzedaży, właściciel firmy rodzinnej z silną marką osobistą.' },
@@ -151,7 +151,7 @@ window.ACADEMY = {
             ] },
             { t: 'warn', v: '<b>„Super” nie znaczy „tak”.</b> U I entuzjazm jest formą uprzejmości i budowania relacji, nie deklaracją zakupową. Test: zadaj pytanie o konkretny termin i konkretną osobę decyzyjną. Jeśli odpowiedź się rozmywa, entuzjazm był towarzyski.' },
             { t: 'scene', title: 'Scenka: entuzjazm bez decyzji', lines: [
-              { who: 'Klient I', cls: 'k', text: 'Rewelacja, naprawdę. Muszę o tym opowiedzieć żonie, ona się interesuje ekologią.' },
+              { who: 'Klient I', cls: 'k', text: 'Rewelacja, naprawdę. Muszę o tym opowiedzieć żonie, ona się interesuje nowymi technologiami.' },
               { who: 'Handlowiec', cls: 'c', text: 'Świetnie. Żeby to nie zostało w sferze rozmowy: mam wolne dwa terminy montażu — 12 i 19 maja. Który wpisać wstępnie?' },
               { who: 'Klient I', cls: 'k', text: 'Hmm, może ten drugi. A mogę jeszcze pogadać z Markiem, on ma podobną firmę?' },
               { who: 'Handlowiec', cls: 'c', text: 'Tak, wyślę panu jednostronicowe podsumowanie, które można przesłać Markowi. Wracam w czwartek o 10:00 — wtedy potwierdzimy 19 maja albo przesuniemy.' }
@@ -193,8 +193,8 @@ window.ACADEMY = {
             ] },
             { t: 'warn', v: '<b>Milczenie S to nie odmowa.</b> Cisza w słuchawce oznacza, że klient przetwarza i waży ryzyko. Jeśli w nią wejdziesz z kolejnym argumentem, zabierasz mu czas na decyzję. Policz do pięciu.' },
             { t: 'scene', title: 'Scenka: ostrożność, nie opór', lines: [
-              { who: 'Klient S', cls: 'k', text: 'A co, jeśli po dwóch latach padnie falownik? Firma będzie jeszcze istnieć?' },
-              { who: 'Handlowiec', cls: 'c', text: 'Rozumiem obawę. Działamy od 2016 roku, mamy 1 400 instalacji, serwis w 48 godzin i 12 lat gwarancji producenta zapisane w umowie. Mogę panu podać trzy numery do klientów, którzy mają instalacje od czterech lat.' },
+              { who: 'Klient S', cls: 'k', text: 'A co, jeśli po dwóch latach system przestanie być wspierany? Firma będzie jeszcze istnieć?' },
+              { who: 'Handlowiec', cls: 'c', text: 'Rozumiem obawę. Działamy od 2016 roku, mamy 1 400 wdrożeń, reakcję w 48 godzin i 12 lat wsparcia zapisane w umowie. Mogę panu podać trzy numery do klientów, którzy pracują z nami od czterech lat.' },
               { who: 'Klient S', cls: 'k', text: '...' },
               { who: 'Handlowiec', cls: 'c', text: '(po chwili) Jeśli to pomoże, wyślę umowę w PDF, żeby pan spokojnie przeczytał, i zadzwonię w poniedziałek. Bez pośpiechu.' }
             ], note: 'S potrzebuje czasu i dowodu, że nikt go nie popędza.' }
@@ -221,7 +221,7 @@ window.ACADEMY = {
             { t: 'ul', v: [
               'pytania precyzyjne, często o parametr, normę, certyfikat',
               'prosi o ofertę na piśmie, specyfikację, kartę techniczną',
-              'wyłapuje niespójności: „tu jest 10 kWp, a tu 9,8”',
+              'wyłapuje niespójności: „tu jest 40 stanowisk, a tu 38”',
               'nie mówi komplementów, mówi fakty',
               'chce wiedzieć, co dokładnie jest w cenie, a co nie'
             ] },
@@ -235,10 +235,10 @@ window.ACADEMY = {
             ] },
             { t: 'warn', v: '<b>Nie mów „na pewno”, jeśli nie masz danych.</b> C zapamiętuje każde niedotrzymane zapewnienie. Lepiej: „sprawdzę i odpowiem do czwartku” niż „tak, oczywiście, że tak”.' },
             { t: 'scene', title: 'Scenka: pytanie, które ratuje deal', lines: [
-              { who: 'Klient C', cls: 'k', text: 'W ofercie jest 6 200 zł za kWp, a w kalkulacji 6 350. Która liczba obowiązuje?' },
+              { who: 'Klient C', cls: 'k', text: 'W ofercie jest 6 200 zł za stanowisko, a w kalkulacji 6 350. Która liczba obowiązuje?' },
               { who: 'Handlowiec', cls: 'c', text: 'Dobrze, że pan to zauważył. Obowiązuje 6 350 — 6 200 było z poprzedniej wersji cennika. Poprawiam ofertę i wysyłam nową wersję z datą dzisiejszą, żeby nie było wątpliwości.' },
-              { who: 'Klient C', cls: 'k', text: 'Dobrze. A co jeśli w zimie produkcja spadnie o 20%?' },
-              { who: 'Handlowiec', cls: 'c', text: 'W naszym modelu przyjęliśmy 980 kWh/kWp rocznie, to wartość konserwatywna dla tego regionu. Przy 800 zwrot wydłuża się z 5,2 do 6,1 roku. Wysyłam arkusz, w którym może pan zmienić to założenie.' }
+              { who: 'Klient C', cls: 'k', text: 'Dobrze. A co jeśli w drugim kwartale zamówienia spadną o 20%?' },
+              { who: 'Handlowiec', cls: 'c', text: 'W naszym modelu przyjęliśmy 1 400 zamówień miesięcznie na stanowisko, to wartość konserwatywna dla tej branży. Przy 1 100 zwrot wydłuża się z 5,2 do 6,1 roku. Wysyłam arkusz, w którym może pan zmienić to założenie.' }
             ], note: 'C nie szuka dziury, żeby wygrać. Szuka potwierdzenia, że jesteś wiarygodny.' }
           ],
           key: [
@@ -298,9 +298,9 @@ window.ACADEMY = {
           title: 'Adaptacja: ten sam argument w czterech językach',
           lede: 'Jak przełożyć jedną ofertę na cztery sposoby mówienia, jak odpowiadać na obiekcje per typ i jak nie wywołać konfliktu w zespole.',
           blocks: [
-            { t: 'p', v: 'Masz jedną ofertę i czterech klientów. Nie zmieniasz produktu ani ceny. Zmieniasz kolejność, język i nośnik argumentu. Poniżej ten sam argument — instalacja 10 kWp z magazynem — powiedziany cztery razy.' },
+            { t: 'p', v: 'Masz jedną ofertę i czterech klientów. Nie zmieniasz produktu ani ceny. Zmieniasz kolejność, język i nośnik argumentu. Poniżej ten sam argument — wdrożenie systemu obsługi zamówień — powiedziany cztery razy.' },
             { t: 'tbl', head: ['Element', 'Do D', 'Do I', 'Do S', 'Do C'], rows: [
-              ['<b>Otwarcie</b>', '„Zwrot w 5 lat, montaż w 6 tygodni”', '„Sąsiad z ulicy obok ma to od roku i poleca”', '„Sprawdzona instalacja, 12 lat gwarancji”', '„Model z trzema scenariuszami zużycia”'],
+              ['<b>Otwarcie</b>', '„Zwrot w 5 lat, start w 6 tygodni”', '„Sąsiad z ulicy obok ma to od roku i poleca”', '„Sprawdzone wdrożenie, 12 lat wsparcia”', '„Model z trzema scenariuszami zamówień”'],
               ['<b>Dowód</b>', 'liczba i termin', 'zdjęcie realizacji i nazwa firmy', 'referencje i zapis w umowie', 'karta techniczna i wyliczenia'],
               ['<b>Zamknięcie</b>', '„A czy B?”', '„Rezerwuję termin, potwierdzam w piątek”', '„Prześlemy umowę, wracam w poniedziałek”', '„Wysyłam arkusz do weryfikacji”']
             ] },
