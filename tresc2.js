@@ -346,3 +346,17 @@ Porównaj: długość rozmów, liczbę umówionych kroków i liczbę pytań, kt�
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '10': ['img/disc-matrix.svg', 'Dwie osie Marstona i cztery strategie.'],
+    '11': ['img/disc-intensity.svg', 'Trzy natężenia i karikatura jako sygnał presji.'],
+    '12': ['img/disc-adapt.svg', 'Jedna oferta w czterech językach.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
