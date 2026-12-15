@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Komunikacji DISC</title>
+    <link>https://tomkrawczyk.github.io/akademia-komunikacji-disc/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Komunikacji DISC. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-komunikacji-disc/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-komunikacji-disc/img/cover.png</url><title>Akademia Komunikacji DISC</title><link>https://tomkrawczyk.github.io/akademia-komunikacji-disc/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Cztery filtry percepcji</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/01-cztery-filtry-percepcji.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/01-cztery-filtry-percepcji.mp3" length="1538837" type="audio/mpeg"/>
+      <itunes:duration>3:12</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · Twoje domyślne ustawienie</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/02-twoje-domyslne-ustawienie.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/02-twoje-domyslne-ustawienie.mp3" length="1353560" type="audio/mpeg"/>
+      <itunes:duration>2:49</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · D — Dominujący: wynik ponad wszystko</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/03-d-dominujacy-wynik-ponad-wszystko.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/03-d-dominujacy-wynik-ponad-wszystko.mp3" length="1593573" type="audio/mpeg"/>
+      <itunes:duration>3:19</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · I — Wpływowy: ludzie, emocje, historia</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/04-i-wpywowy-ludzie-emocje-historia.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/04-i-wpywowy-ludzie-emocje-historia.mp3" length="1418471" type="audio/mpeg"/>
+      <itunes:duration>2:57</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · S — Stabilny: bezpieczeństwo i spokój</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/05-s-stabilny-bezpieczenstwo-i-spokoj.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/05-s-stabilny-bezpieczenstwo-i-spokoj.mp3" length="1375079" type="audio/mpeg"/>
+      <itunes:duration>2:52</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · C — Sumienny: dane i porządek</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/06-c-sumienny-dane-i-porzadek.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/06-c-sumienny-dane-i-porzadek.mp3" length="1445342" type="audio/mpeg"/>
+      <itunes:duration>3:01</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Rozpoznawanie typu w 60 sekund</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/07-rozpoznawanie-typu-w-60-sekund.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/07-rozpoznawanie-typu-w-60-sekund.mp3" length="1116828" type="audio/mpeg"/>
+      <itunes:duration>2:20</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Adaptacja: ten sam argument w czterech językach</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/08-adaptacja-ten-sam-argument-w-czterech-jezykach.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/08-adaptacja-ten-sam-argument-w-czterech-jezykach.mp3" length="1727598" type="audio/mpeg"/>
+      <itunes:duration>3:36</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Marston: człowiek, który wymyślił DISC</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/09-marston-czowiek-ktory-wymysli-disc.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/09-marston-czowiek-ktory-wymysli-disc.mp3" length="1955112" type="audio/mpeg"/>
+      <itunes:duration>4:04</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · Dwie osie i cztery ćwiartki</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/10-dwie-osie-i-cztery-cwiartki.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/10-dwie-osie-i-cztery-cwiartki.mp3" length="1920154" type="audio/mpeg"/>
+      <itunes:duration>4:00</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Natężenie: dlaczego „typ” to za mało</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/11-natezenie-dlaczego-typ-to-za-mao.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/11-natezenie-dlaczego-typ-to-za-mao.mp3" length="1559401" type="audio/mpeg"/>
+      <itunes:duration>3:15</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Cztery strategie, cztery sposoby prowadzenia</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/12-cztery-strategie-cztery-sposoby-prowadzenia.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/12-cztery-strategie-cztery-sposoby-prowadzenia.mp3" length="1754090" type="audio/mpeg"/>
+      <itunes:duration>3:39</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>13 · Dwanaście zdań, które działają</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/13-dwanascie-zdan-ktore-dziaaja.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/13-dwanascie-zdan-ktore-dziaaja.mp3" length="1420385" type="audio/mpeg"/>
+      <itunes:duration>2:58</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 13 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>14 · Granice modelu i etyka</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/14-granice-modelu-i-etyka.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/14-granice-modelu-i-etyka.mp3" length="1476052" type="audio/mpeg"/>
+      <itunes:duration>3:04</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 14 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>15 · Typ, rola i kultura: dlaczego ludzie zachowują się „niekonsekwentnie”</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/15-typ-rola-i-kultura-dlaczego-ludzie-zachowuja-sie.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/15-typ-rola-i-kultura-dlaczego-ludzie-zachowuja-sie.mp3" length="1405641" type="audio/mpeg"/>
+      <itunes:duration>2:56</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 15 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>16 · Wdrożenie w 30 dni</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/16-wdrozenie-w-30-dni.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-komunikacji-disc/dist/audio/16-wdrozenie-w-30-dni.mp3" length="1339729" type="audio/mpeg"/>
+      <itunes:duration>2:47</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 16 akademii Akademia Komunikacji DISC, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
